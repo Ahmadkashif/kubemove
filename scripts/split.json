@@ -1,0 +1,25 @@
+{
+ "design": [
+  "argoproj/argo-workflows",
+  "cert-manager/cert-manager",
+  "knative/serving",
+  "kubernetes-sigs/metrics-server",
+  "kubernetes/kube-state-metrics",
+  "longhorn/longhorn",
+  "nginxinc/kubernetes-ingress",
+  "projectcontour/contour",
+  "traefik/traefik"
+ ],
+ "held_out": [
+  "istio/istio",
+  "jaegertracing/jaeger-operator",
+  "kedacore/keda",
+  "kubernetes-sigs/external-dns",
+  "kubernetes/dashboard",
+  "kubernetes/kubernetes",
+  "open-policy-agent/gatekeeper",
+  "prometheus-operator/prometheus-operator",
+  "tektoncd/pipeline",
+  "vmware-tanzu/velero"
+ ]
+}

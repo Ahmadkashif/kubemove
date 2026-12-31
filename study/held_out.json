@@ -1,0 +1,1684 @@
+{
+ "target": "1.32",
+ "projects": {
+  "istio/istio": 112,
+  "jaegertracing/jaeger-operator": 1,
+  "kedacore/keda": 3,
+  "kubernetes-sigs/external-dns": 1,
+  "kubernetes/dashboard": 2,
+  "kubernetes/kubernetes": 209,
+  "open-policy-agent/gatekeeper": 34,
+  "prometheus-operator/prometheus-operator": 17,
+  "tektoncd/pipeline": 21,
+  "vmware-tanzu/velero": 11
+ },
+ "counts": {
+  "objects": 411,
+  "whole before the move": 342,
+  "settings deleted by the second fix": 24388,
+  "accepted: version line": 38,
+  "accepted: version line, refused fields deleted": 244,
+  "accepted: kubemove": 228,
+  "asked a person": 124,
+  "accepted without asking": 218,
+  "said fixed but refused": 0,
+  "also in the newer release": 167,
+  "repeats left out": 219,
+  "kinds with no successor": 41
+ },
+ "groups": {
+  "written by people": {
+   "accepted: version line": 38,
+   "accepted: version line, refused fields deleted": 141,
+   "accepted: kubemove": 228,
+   "whole before the move": 229,
+   "asked a person": 11,
+   "accepted without asking": 218
+  },
+  "machine-made": {
+   "accepted: version line": 0,
+   "accepted: version line, refused fields deleted": 103,
+   "accepted: kubemove": 0,
+   "whole before the move": 113,
+   "asked a person": 113,
+   "accepted without asking": 0
+  }
+ },
+ "kinds": {
+  "Ingress": {
+   "objects": 35,
+   "version line": 0,
+   "version line, refused fields deleted": 4,
+   "kubemove": 29,
+   "whole": 33
+  },
+  "CustomResourceDefinition": {
+   "objects": 140,
+   "version line": 0,
+   "version line, refused fields deleted": 99,
+   "kubemove": 131,
+   "whole": 131
+  },
+  "MutatingWebhookConfiguration": {
+   "objects": 13,
+   "version line": 2,
+   "version line, refused fields deleted": 5,
+   "kubemove": 8,
+   "whole": 11
+  },
+  "ValidatingWebhookConfiguration": {
+   "objects": 16,
+   "version line": 3,
+   "version line, refused fields deleted": 6,
+   "kubemove": 10,
+   "whole": 13
+  },
+  "PodDisruptionBudget": {
+   "objects": 17,
+   "version line": 14,
+   "version line, refused fields deleted": 16,
+   "kubemove": 14,
+   "whole": 16
+  },
+  "HorizontalPodAutoscaler": {
+   "objects": 20,
+   "version line": 0,
+   "version line, refused fields deleted": 0,
+   "kubemove": 14,
+   "whole": 16
+  },
+  "ClusterRoleBinding": {
+   "objects": 12,
+   "version line": 6,
+   "version line, refused fields deleted": 10,
+   "kubemove": 6,
+   "whole": 10
+  },
+  "RoleBinding": {
+   "objects": 9,
+   "version line": 3,
+   "version line, refused fields deleted": 7,
+   "kubemove": 3,
+   "whole": 7
+  },
+  "APIService": {
+   "objects": 2,
+   "version line": 2,
+   "version line, refused fields deleted": 2,
+   "kubemove": 2,
+   "whole": 2
+  },
+  "ClusterRole": {
+   "objects": 11,
+   "version line": 5,
+   "version line, refused fields deleted": 9,
+   "kubemove": 5,
+   "whole": 9
+  },
+  "CertificateSigningRequest": {
+   "objects": 4,
+   "version line": 0,
+   "version line, refused fields deleted": 0,
+   "kubemove": 0,
+   "whole": 3
+  },
+  "ControllerRevision": {
+   "objects": 6,
+   "version line": 0,
+   "version line, refused fields deleted": 4,
+   "kubemove": 0,
+   "whole": 4
+  },
+  "Deployment": {
+   "objects": 19,
+   "version line": 0,
+   "version line, refused fields deleted": 12,
+   "kubemove": 3,
+   "whole": 15
+  },
+  "StatefulSet": {
+   "objects": 11,
+   "version line": 1,
+   "version line, refused fields deleted": 9,
+   "kubemove": 1,
+   "whole": 9
+  },
+  "DaemonSet": {
+   "objects": 10,
+   "version line": 0,
+   "version line, refused fields deleted": 8,
+   "kubemove": 0,
+   "whole": 8
+  },
+  "ReplicaSet": {
+   "objects": 10,
+   "version line": 0,
+   "version line, refused fields deleted": 8,
+   "kubemove": 0,
+   "whole": 8
+  },
+  "TokenReview": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "LocalSubjectAccessReview": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "SelfSubjectAccessReview": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "SelfSubjectRulesReview": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "SubjectAccessReview": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "CronJob": {
+   "objects": 5,
+   "version line": 0,
+   "version line, refused fields deleted": 3,
+   "kubemove": 0,
+   "whole": 3
+  },
+  "Lease": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "Event": {
+   "objects": 3
+  },
+  "NetworkPolicy": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "RuntimeClass": {
+   "objects": 6,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 4
+  },
+  "Eviction": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "Role": {
+   "objects": 6,
+   "version line": 0,
+   "version line, refused fields deleted": 4,
+   "kubemove": 0,
+   "whole": 4
+  },
+  "PriorityClass": {
+   "objects": 10,
+   "version line": 0,
+   "version line, refused fields deleted": 6,
+   "kubemove": 0,
+   "whole": 6
+  },
+  "VolumeAttachment": {
+   "objects": 10,
+   "version line": 0,
+   "version line, refused fields deleted": 6,
+   "kubemove": 0,
+   "whole": 6
+  },
+  "CSIDriver": {
+   "objects": 5,
+   "version line": 1,
+   "version line, refused fields deleted": 3,
+   "kubemove": 1,
+   "whole": 3
+  },
+  "CSINode": {
+   "objects": 3,
+   "version line": 0,
+   "version line, refused fields deleted": 2,
+   "kubemove": 0,
+   "whole": 2
+  },
+  "StorageClass": {
+   "objects": 4,
+   "version line": 1,
+   "version line, refused fields deleted": 3,
+   "kubemove": 1,
+   "whole": 3
+  }
+ },
+ "against later edits": {
+  "different value": 14,
+  "same": 449,
+  "field gone, though its part of the file is still there": 35,
+  "whole part gone": 89
+ },
+ "refused": [
+  [
+   "kubernetes/kubernetes",
+   "hack/testdata/csr.yml",
+   "CertificateSigningRequest",
+   "foo",
+   [
+    "'signerName' is a required property"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/admissionregistration.k8s.io.v1beta1.MutatingWebhookConfiguration.yaml",
+   "MutatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/admissionregistration.k8s.io.v1beta1.ValidatingWebhookConfiguration.yaml",
+   "ValidatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/apps.v1beta1.ControllerRevision.yaml",
+   "ControllerRevision",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/apps.v1beta2.ControllerRevision.yaml",
+   "ControllerRevision",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/authentication.k8s.io.v1beta1.TokenReview.yaml",
+   "TokenReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/authorization.k8s.io.v1beta1.LocalSubjectAccessReview.yaml",
+   "LocalSubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/authorization.k8s.io.v1beta1.SelfSubjectAccessReview.yaml",
+   "SelfSubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/authorization.k8s.io.v1beta1.SelfSubjectRulesReview.yaml",
+   "SelfSubjectRulesReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/authorization.k8s.io.v1beta1.SubjectAccessReview.yaml",
+   "SubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/autoscaling.v2beta1.HorizontalPodAutoscaler.yaml",
+   "HorizontalPodAutoscaler",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "'metric' is a required property"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/batch.v1beta1.CronJob.yaml",
+   "CronJob",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/certificates.k8s.io.v1beta1.CertificateSigningRequest.yaml",
+   "CertificateSigningRequest",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "'signerName' is a required property"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/coordination.k8s.io.v1beta1.Lease.yaml",
+   "Lease",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/extensions.v1beta1.Ingress.yaml",
+   "Ingress",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/networking.k8s.io.v1beta1.Ingress.yaml",
+   "Ingress",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/node.k8s.io.v1alpha1.RuntimeClass.yaml",
+   "RuntimeClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/node.k8s.io.v1beta1.RuntimeClass.yaml",
+   "RuntimeClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/policy.v1beta1.Eviction.yaml",
+   "Eviction",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/policy.v1beta1.PodDisruptionBudget.yaml",
+   "PodDisruptionBudget",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1alpha1.ClusterRole.yaml",
+   "ClusterRole",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1alpha1.ClusterRoleBinding.yaml",
+   "ClusterRoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('apiVersion' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1alpha1.Role.yaml",
+   "Role",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1alpha1.RoleBinding.yaml",
+   "RoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('apiVersion' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1beta1.ClusterRole.yaml",
+   "ClusterRole",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1beta1.ClusterRoleBinding.yaml",
+   "ClusterRoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1beta1.Role.yaml",
+   "Role",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/rbac.authorization.k8s.io.v1beta1.RoleBinding.yaml",
+   "RoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/scheduling.k8s.io.v1alpha1.PriorityClass.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/scheduling.k8s.io.v1beta1.PriorityClass.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/storage.k8s.io.v1alpha1.VolumeAttachment.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/storage.k8s.io.v1beta1.CSIDriver.yaml",
+   "CSIDriver",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/storage.k8s.io.v1beta1.CSINode.yaml",
+   "CSINode",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/storage.k8s.io.v1beta1.StorageClass.yaml",
+   "StorageClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/HEAD/storage.k8s.io.v1beta1.VolumeAttachment.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/admissionregistration.k8s.io.v1beta1.MutatingWebhookConfiguration.after_roundtrip.yaml",
+   "MutatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/admissionregistration.k8s.io.v1beta1.ValidatingWebhookConfiguration.after_roundtrip.yaml",
+   "ValidatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta1.ControllerRevision.after_roundtrip.yaml",
+   "ControllerRevision",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta1.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta1.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta1.StatefulSet.after_roundtrip.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta1.StatefulSet.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.ControllerRevision.after_roundtrip.yaml",
+   "ControllerRevision",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.DaemonSet.after_roundtrip.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.DaemonSet.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.ReplicaSet.after_roundtrip.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.ReplicaSet.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.StatefulSet.after_roundtrip.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/apps.v1beta2.StatefulSet.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/authentication.k8s.io.v1beta1.TokenReview.after_roundtrip.yaml",
+   "TokenReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/authorization.k8s.io.v1beta1.LocalSubjectAccessReview.after_roundtrip.yaml",
+   "LocalSubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/authorization.k8s.io.v1beta1.SelfSubjectAccessReview.after_roundtrip.yaml",
+   "SelfSubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/authorization.k8s.io.v1beta1.SelfSubjectRulesReview.after_roundtrip.yaml",
+   "SelfSubjectRulesReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/authorization.k8s.io.v1beta1.SubjectAccessReview.after_roundtrip.yaml",
+   "SubjectAccessReview",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/autoscaling.v2beta1.HorizontalPodAutoscaler.after_roundtrip.yaml",
+   "HorizontalPodAutoscaler",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "'metric' is a required property"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/batch.v1beta1.CronJob.after_roundtrip.yaml",
+   "CronJob",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/certificates.k8s.io.v1beta1.CertificateSigningRequest.after_roundtrip.yaml",
+   "CertificateSigningRequest",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "'signerName' is a required property"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/coordination.k8s.io.v1beta1.Lease.after_roundtrip.yaml",
+   "Lease",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.DaemonSet.after_roundtrip.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.DaemonSet.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.Ingress.after_roundtrip.yaml",
+   "Ingress",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.NetworkPolicy.after_roundtrip.yaml",
+   "NetworkPolicy",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.NetworkPolicy.yaml",
+   "NetworkPolicy",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.ReplicaSet.after_roundtrip.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/extensions.v1beta1.ReplicaSet.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/networking.k8s.io.v1beta1.Ingress.after_roundtrip.yaml",
+   "Ingress",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/node.k8s.io.v1alpha1.RuntimeClass.after_roundtrip.yaml",
+   "RuntimeClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/node.k8s.io.v1beta1.RuntimeClass.after_roundtrip.yaml",
+   "RuntimeClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/policy.v1beta1.Eviction.after_roundtrip.yaml",
+   "Eviction",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/policy.v1beta1.PodDisruptionBudget.after_roundtrip.yaml",
+   "PodDisruptionBudget",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1alpha1.ClusterRole.after_roundtrip.yaml",
+   "ClusterRole",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1alpha1.ClusterRoleBinding.after_roundtrip.yaml",
+   "ClusterRoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('apiVersion' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1alpha1.Role.after_roundtrip.yaml",
+   "Role",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1alpha1.RoleBinding.after_roundtrip.yaml",
+   "RoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('apiVersion' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1beta1.ClusterRole.after_roundtrip.yaml",
+   "ClusterRole",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1beta1.ClusterRoleBinding.after_roundtrip.yaml",
+   "ClusterRoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1beta1.Role.after_roundtrip.yaml",
+   "Role",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/rbac.authorization.k8s.io.v1beta1.RoleBinding.after_roundtrip.yaml",
+   "RoleBinding",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/scheduling.k8s.io.v1alpha1.PriorityClass.after_roundtrip.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/scheduling.k8s.io.v1beta1.PriorityClass.after_roundtrip.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/storage.k8s.io.v1alpha1.VolumeAttachment.after_roundtrip.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/storage.k8s.io.v1beta1.CSIDriver.after_roundtrip.yaml",
+   "CSIDriver",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/storage.k8s.io.v1beta1.CSINode.after_roundtrip.yaml",
+   "CSINode",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/storage.k8s.io.v1beta1.StorageClass.after_roundtrip.yaml",
+   "StorageClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.14.0/storage.k8s.io.v1beta1.VolumeAttachment.after_roundtrip.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/admissionregistration.k8s.io.v1beta1.MutatingWebhookConfiguration.after_roundtrip.yaml",
+   "MutatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/admissionregistration.k8s.io.v1beta1.ValidatingWebhookConfiguration.after_roundtrip.yaml",
+   "ValidatingWebhookConfiguration",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta1.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta1.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta1.StatefulSet.after_roundtrip.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta1.StatefulSet.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.DaemonSet.after_roundtrip.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.DaemonSet.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.ReplicaSet.after_roundtrip.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.ReplicaSet.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.StatefulSet.after_roundtrip.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/apps.v1beta2.StatefulSet.yaml",
+   "StatefulSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/batch.v1beta1.CronJob.after_roundtrip.yaml",
+   "CronJob",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.DaemonSet.after_roundtrip.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.DaemonSet.yaml",
+   "DaemonSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.Deployment.after_roundtrip.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.Deployment.yaml",
+   "Deployment",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.ReplicaSet.after_roundtrip.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/extensions.v1beta1.ReplicaSet.yaml",
+   "ReplicaSet",
+   "2",
+   [
+    "Additional properties are not allowed ('fields' was unexpected)",
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/scheduling.k8s.io.v1alpha1.PriorityClass.after_roundtrip.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/scheduling.k8s.io.v1beta1.PriorityClass.after_roundtrip.yaml",
+   "PriorityClass",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/storage.k8s.io.v1alpha1.VolumeAttachment.after_roundtrip.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ],
+  [
+   "kubernetes/kubernetes",
+   "staging/src/k8s.io/api/testdata/v1.15.0/storage.k8s.io.v1beta1.VolumeAttachment.after_roundtrip.yaml",
+   "VolumeAttachment",
+   "2",
+   [
+    "Additional properties are not allowed ('clusterName' was unexpected)"
+   ]
+  ]
+ ],
+ "different values": [
+  [
+   "istio/istio",
+   "Ingress",
+   "gateway",
+   ".spec.rules.<0>.http.paths.</productpage>.pathType",
+   "ImplementationSpecific",
+   "Exact"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "gateway",
+   ".spec.rules.<0>.http.paths.</productpage>.backend.service.port.number",
+   "8080",
+   "9080"
+  ],
+  [
+   "istio/istio",
+   "CustomResourceDefinition",
+   "serviceentries.networking.istio.io",
+   ".spec.versions.<v1alpha3>.additionalPrinterColumns.<Resolution>.description",
+   "Service discovery mode for the hosts (NONE, STATIC, or DNS)",
+   "Service resolution mode for the hosts (NONE, STATIC, or DNS)"
+  ],
+  [
+   "istio/istio",
+   "CustomResourceDefinition",
+   "serviceentries.networking.istio.io",
+   ".spec.versions.<v1beta1>.additionalPrinterColumns.<Resolution>.description",
+   "Service discovery mode for the hosts (NONE, STATIC, or DNS)",
+   "Service resolution mode for the hosts (NONE, STATIC, or DNS)"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "gateway",
+   ".spec.rules.<0>.http.paths.</productpage>.pathType",
+   "ImplementationSpecific",
+   "Exact"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "gateway",
+   ".spec.rules.<0>.http.paths.</login>.pathType",
+   "ImplementationSpecific",
+   "Exact"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "gateway",
+   ".spec.rules.<0>.http.paths.</logout>.pathType",
+   "ImplementationSpecific",
+   "Exact"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "validating-webhook-configuration",
+   ".webhooks.<check-ignore-label.gatekeeper.sh>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "validating-webhook-configuration",
+   ".webhooks.<validation.gatekeeper.sh>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "gatekeeper-validating-webhook-configuration",
+   ".webhooks.<validation.gatekeeper.sh>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "gatekeeper-validating-webhook-configuration",
+   ".webhooks.<check-ignore-label.gatekeeper.sh>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "prometheus-operator/prometheus-operator",
+   "CustomResourceDefinition",
+   "alertmanagers.monitoring.coreos.com",
+   ".spec.versions.<v1>.additionalPrinterColumns.<Replicas>.description",
+   "The desired replicas number of Alertmanagers",
+   "The number of desired replicas"
+  ],
+  [
+   "prometheus-operator/prometheus-operator",
+   "MutatingWebhookConfiguration",
+   "prometheus-operator-rulesvalidation",
+   ".webhooks.<prometheusrulemutate.monitoring.coreos.com>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "prometheus-operator/prometheus-operator",
+   "ValidatingWebhookConfiguration",
+   "prometheus-operator-rulesvalidation",
+   ".webhooks.<prometheusrulemutate.monitoring.coreos.com>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ]
+ ],
+ "fields gone": [
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.defaultBackend.service.name"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.defaultBackend.service.port.number"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.<0>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo2",
+   ".spec.rules.<foohost.bar.com>.http.paths.</second>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</path>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</sub/path>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</sub/path/>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</regex1.*>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</regex2*>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "foo",
+   ".spec.rules.<foohost.bar.com>.http.paths.</regex3/*>.pathType"
+  ],
+  [
+   "istio/istio",
+   "Ingress",
+   "tls",
+   ".spec.rules.<foo.org>.http.paths.</*>.pathType"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.scope"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplates.templates.gatekeeper.sh",
+   ".spec.scope"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.caBundle"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "configs.config.gatekeeper.sh",
+   ".spec.scope"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.caBundle"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constraintpodstatuses.status.gatekeeper.sh",
+   ".spec.scope"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.caBundle"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "CustomResourceDefinition",
+   "constrainttemplatepodstatuses.status.gatekeeper.sh",
+   ".spec.scope"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "validating-webhook-configuration",
+   ".webhooks.<validation.gatekeeper.sh>.admissionReviewVersions.<0>"
+  ],
+  [
+   "open-policy-agent/gatekeeper",
+   "ValidatingWebhookConfiguration",
+   "validating-webhook-configuration",
+   ".webhooks.<check-ignore-label.gatekeeper.sh>.admissionReviewVersions.<0>"
+  ],
+  [
+   "tektoncd/pipeline",
+   "Deployment",
+   "tekton-pipelines-controller",
+   ".spec.selector.matchLabels.app"
+  ],
+  [
+   "tektoncd/pipeline",
+   "Deployment",
+   "tekton-pipelines-webhook",
+   ".spec.selector.matchLabels.app"
+  ]
+ ]
+}

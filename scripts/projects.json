@@ -1,0 +1,21 @@
+{
+  "cert-manager/cert-manager": ["v0.15.0", "v1.11.0"],
+  "argoproj/argo-workflows": ["v2.8.0", "v3.4.0"],
+  "kubernetes-sigs/metrics-server": ["v0.3.6", "v0.6.4"],
+  "kubernetes/kube-state-metrics": ["v1.9.5", "v2.9.0"],
+  "kubernetes/dashboard": ["v2.0.0", "v2.7.0"],
+  "kubernetes-sigs/external-dns": ["v0.7.0", "v0.13.0"],
+  "prometheus-operator/prometheus-operator": ["v0.38.0", "v0.65.0"],
+  "traefik/traefik": ["v2.2.0", "v2.10.0"],
+  "projectcontour/contour": ["v1.4.0", "v1.25.0"],
+  "tektoncd/pipeline": ["v0.11.0", "v0.44.0"],
+  "vmware-tanzu/velero": ["v1.3.0", "v1.11.0"],
+  "kedacore/keda": ["v1.4.1", "v2.10.0"],
+  "open-policy-agent/gatekeeper": ["v3.1.0", "v3.12.0"],
+  "knative/serving": ["v0.14.0", "knative-v1.8.0"],
+  "nginxinc/kubernetes-ingress": ["v1.7.0", "v3.1.0"],
+  "longhorn/longhorn": ["v1.0.0", "v1.4.0"],
+  "jaegertracing/jaeger-operator": ["v1.17.0", "v1.45.0"],
+  "istio/istio": ["1.6.0", "1.17.0"],
+  "kubernetes/kubernetes": ["v1.16.0", "v1.26.0"]
+}
