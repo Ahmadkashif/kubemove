@@ -1,0 +1,884 @@
+{
+ "target": "1.32",
+ "projects": {
+  "argoproj/argo-workflows": 4,
+  "cert-manager/cert-manager": 6,
+  "knative/serving": 150,
+  "kubernetes-sigs/metrics-server": 5,
+  "kubernetes/kube-state-metrics": 5,
+  "longhorn/longhorn": 7,
+  "nginxinc/kubernetes-ingress": 51,
+  "projectcontour/contour": 17,
+  "traefik/traefik": 41
+ },
+ "counts": {
+  "objects": 286,
+  "whole before the move": 286,
+  "settings deleted by the second fix": 8400,
+  "accepted: version line": 106,
+  "accepted: version line, refused fields deleted": 181,
+  "accepted: kubemove": 285,
+  "asked a person": 4,
+  "accepted without asking": 282,
+  "said fixed but refused": 0,
+  "also in the newer release": 178,
+  "repeats left out": 168
+ },
+ "kinds": {
+  "CustomResourceDefinition": {
+   "objects": 92,
+   "version line": 0,
+   "version line, refused fields deleted": 71,
+   "kubemove": 92,
+   "whole": 92
+  },
+  "HorizontalPodAutoscaler": {
+   "objects": 12,
+   "version line": 0,
+   "version line, refused fields deleted": 0,
+   "kubemove": 12,
+   "whole": 12
+  },
+  "ValidatingWebhookConfiguration": {
+   "objects": 6,
+   "version line": 4,
+   "version line, refused fields deleted": 4,
+   "kubemove": 6,
+   "whole": 6
+  },
+  "MutatingWebhookConfiguration": {
+   "objects": 6,
+   "version line": 2,
+   "version line, refused fields deleted": 2,
+   "kubemove": 6,
+   "whole": 6
+  },
+  "APIService": {
+   "objects": 3,
+   "version line": 3,
+   "version line, refused fields deleted": 3,
+   "kubemove": 3,
+   "whole": 3
+  },
+  "Deployment": {
+   "objects": 2,
+   "version line": 1,
+   "version line, refused fields deleted": 1,
+   "kubemove": 2,
+   "whole": 2
+  },
+  "CronJob": {
+   "objects": 18,
+   "version line": 18,
+   "version line, refused fields deleted": 18,
+   "kubemove": 18,
+   "whole": 18
+  },
+  "ClusterRole": {
+   "objects": 16,
+   "version line": 16,
+   "version line, refused fields deleted": 16,
+   "kubemove": 16,
+   "whole": 16
+  },
+  "ClusterRoleBinding": {
+   "objects": 18,
+   "version line": 18,
+   "version line, refused fields deleted": 18,
+   "kubemove": 18,
+   "whole": 18
+  },
+  "Role": {
+   "objects": 11,
+   "version line": 11,
+   "version line, refused fields deleted": 11,
+   "kubemove": 11,
+   "whole": 11
+  },
+  "RoleBinding": {
+   "objects": 13,
+   "version line": 13,
+   "version line, refused fields deleted": 13,
+   "kubemove": 13,
+   "whole": 13
+  },
+  "PodDisruptionBudget": {
+   "objects": 9,
+   "version line": 9,
+   "version line, refused fields deleted": 9,
+   "kubemove": 9,
+   "whole": 9
+  },
+  "CertificateSigningRequest": {
+   "objects": 1,
+   "version line": 0,
+   "version line, refused fields deleted": 0,
+   "kubemove": 0,
+   "whole": 1
+  },
+  "Ingress": {
+   "objects": 79,
+   "version line": 11,
+   "version line, refused fields deleted": 15,
+   "kubemove": 79,
+   "whole": 79
+  }
+ },
+ "against later edits": {
+  "same": 347,
+  "field gone, though its part of the file is still there": 40,
+  "whole part gone": 458,
+  "different value": 62
+ },
+ "refused": [
+  [
+   "kubernetes/kube-state-metrics",
+   "tests/manifests/csr.yaml",
+   "CertificateSigningRequest",
+   "my-svc.my-namespace",
+   [
+    "'signerName' is a required property"
+   ]
+  ]
+ ],
+ "different values": [
+  [
+   "knative/serving",
+   "MutatingWebhookConfiguration",
+   "cert-manager-webhook",
+   ".webhooks.<webhook.cert-manager.io>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "knative/serving",
+   "ValidatingWebhookConfiguration",
+   "cert-manager-webhook",
+   ".webhooks.<webhook.cert-manager.io>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "kubernetes/kube-state-metrics",
+   "Ingress",
+   "example-ingress",
+   ".spec.rules.<0>.http.paths.</apple>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "kubernetes/kube-state-metrics",
+   "Ingress",
+   "example-ingress",
+   ".spec.rules.<0>.http.paths.</banana>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "kubernetes/kube-state-metrics",
+   "MutatingWebhookConfiguration",
+   "example-mutatingwebhookconfiguration",
+   ".webhooks.<example.mutatingwebhookconfiguration.com>.admissionReviewVersions.<0>",
+   "v1beta1",
+   "v1"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "engines.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "replicas.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "settings.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "volumes.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "engineimages.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "nodes.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "longhorn/longhorn",
+   "CustomResourceDefinition",
+   "instancemanagers.longhorn.io",
+   ".spec.versions.<v1beta1>.storage",
+   "True",
+   "False"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress",
+   ".spec.rules.<cafe.example.com>.http.paths.</tea>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress",
+   ".spec.rules.<cafe.example.com>.http.paths.</coffee>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress-coffee-minion",
+   ".spec.rules.<cafe.example.com>.http.paths.</coffee>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress-tea-minion",
+   ".spec.rules.<cafe.example.com>.http.paths.</tea>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress-with-session-persistence",
+   ".spec.rules.<cafe.example.com>.http.paths.</tea>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "cafe-ingress-with-session-persistence",
+   ".spec.rules.<cafe.example.com>.http.paths.</coffee>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "grpc-ingress",
+   ".spec.rules.<grpc.example.com>.http.paths.</>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress-backend1-minion",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress-backend2-minion",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress-backend1-minion",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress-backend2-minion",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "annotations-ingress",
+   ".spec.rules.<annotations.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-annotations-ingress-backend1-minion",
+   ".spec.rules.<custom-annotations.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-annotations-ingress-backend2-minion",
+   ".spec.rules.<custom-annotations.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-annotations-ingress",
+   ".spec.rules.<custom-annotations.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-annotations-ingress",
+   ".spec.rules.<custom-annotations.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "example-ingress",
+   ".spec.rules.<externalnginx.com>.http.paths.</>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress-backend1-minion",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress-backend2-minion",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "hsts-ingress",
+   ".spec.rules.<hsts.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-class-ingress",
+   ".spec.rules.<custom-class.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "custom-class-ingress",
+   ".spec.rules.<custom-class.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "default-class-ingress",
+   ".spec.rules.<default-class.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "default-class-ingress",
+   ".spec.rules.<default-class.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "no-class-ingress",
+   ".spec.rules.<no-class.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "no-class-ingress",
+   ".spec.rules.<no-class.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-auth-ingress-backend1-minion",
+   ".spec.rules.<jwt-auth-mergeable.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-auth-ingress-backend2-minion",
+   ".spec.rules.<jwt-auth-mergeable.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-secrets-ingress-backend1-minion",
+   ".spec.rules.<jwt-secrets.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-secrets-ingress-backend2-minion",
+   ".spec.rules.<jwt-secrets.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-secrets-ingress",
+   ".spec.rules.<jwt-secrets.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "jwt-secrets-ingress",
+   ".spec.rules.<jwt-secrets.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "smoke-ingress-backend1-minion",
+   ".spec.rules.<smoke.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "smoke-ingress-backend2-minion",
+   ".spec.rules.<smoke.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "smoke-ingress",
+   ".spec.rules.<smoke.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "smoke-ingress",
+   ".spec.rules.<smoke.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "foreign-ingress",
+   ".spec.rules.<foreign.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "foreign-ingress",
+   ".spec.rules.<foreign.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "watched-ingress",
+   ".spec.rules.<watched.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "watched-ingress",
+   ".spec.rules.<watched.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "wildcard-ingress-backend1-minion",
+   ".spec.rules.<wildcard.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "wildcard-ingress-backend2-minion",
+   ".spec.rules.<wildcard.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "wildcard-ingress",
+   ".spec.rules.<wildcard.example.com>.http.paths.</backend2>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "nginxinc/kubernetes-ingress",
+   "Ingress",
+   "wildcard-ingress",
+   ".spec.rules.<wildcard.example.com>.http.paths.</backend1>.pathType",
+   "ImplementationSpecific",
+   "Prefix"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.rules.<0>.http.paths.</bar>.backend.service.port.number",
+   "443",
+   "80"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.rules.<0>.http.paths.</bar>.backend.service.port.number",
+   "8443",
+   "80"
+  ]
+ ],
+ "fields gone": [
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificaterequests.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificaterequests.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificaterequests.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificaterequests.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificates.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificates.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificates.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "certificates.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "challenges.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "challenges.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "challenges.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "challenges.acme.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "clusterissuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "clusterissuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "clusterissuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "clusterissuers.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "issuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "issuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "issuers.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "issuers.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "orders.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "orders.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "orders.acme.cert-manager.io",
+   ".spec.conversion.webhook.clientConfig.service.path"
+  ],
+  [
+   "cert-manager/cert-manager",
+   "CustomResourceDefinition",
+   "orders.acme.cert-manager.io",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "configurations.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "configurations.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "configurations.serving.knative.dev",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "revisions.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "revisions.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "revisions.serving.knative.dev",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "routes.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "routes.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "routes.serving.knative.dev",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "services.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.name"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "services.serving.knative.dev",
+   ".spec.conversion.webhook.clientConfig.service.namespace"
+  ],
+  [
+   "knative/serving",
+   "CustomResourceDefinition",
+   "services.serving.knative.dev",
+   ".spec.conversion.webhook.conversionReviewVersions.<0>"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.defaultBackend.service.name"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.defaultBackend.service.port.number"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.defaultBackend.service.name"
+  ],
+  [
+   "traefik/traefik",
+   "Ingress",
+   "",
+   ".spec.defaultBackend.service.port.number"
+  ]
+ ]
+}
